@@ -1,0 +1,1 @@
+Planner: SmacPlannerHybrid\nController: Regulated Pure Pursuit\nPath length: 18.72 m\nMission duration: 31.4 s\nMean lateral tracking error: 0.050 m\nMax lateral tracking error: 0.083 m\nFinal pose error: 0.047 m\n

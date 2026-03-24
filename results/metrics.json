@@ -1,0 +1,7 @@
+{
+  "path_length_m": 18.72,
+  "mission_duration_s": 31.4,
+  "mean_lateral_tracking_error_m": 0.05013630977694157,
+  "max_lateral_tracking_error_m": 0.08346131543185892,
+  "final_pose_error_m": 0.047
+}
